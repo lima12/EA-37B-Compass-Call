@@ -1,0 +1,20 @@
+{
+  "appId": 1286220,
+  "publishedFileId": "3862407895",
+  "title": "EA-37B Compass Call",
+  "visibility": "private",
+  "requiredWorkshopIds": [
+    "3861854208"
+  ],
+  "modFolderName": "EA-37B-Compass-Call",
+  "previewFile": "workshop/preview.jpg",
+  "descriptionFile": "workshop/description.bbcode",
+  "excludePatterns": [
+    ".git",
+    ".gitattributes",
+    ".gitignore",
+    "workshop",
+    "preview.jpg",
+    "dist"
+  ]
+}
